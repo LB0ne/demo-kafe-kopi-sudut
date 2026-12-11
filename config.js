@@ -4,6 +4,9 @@
    Ganti teks di antara tanda kutip "...".
    Gambar contoh ada di folder img. Ganti dengan foto asli (jpg/png) lalu tulis nama filenya.
    Foto: taruh file di folder yang sama, tulis nama filenya, mis. "hero.jpg"
+
+   MENAMBAH DATA: salin SATU baris, tempel di bawahnya, ganti isinya. Otomatis muncul di website.
+   (berlaku untuk keunggulan, promo, galeri, testimoni, menu, faq). Hapus baris = hapus dari website.
    ===================================================== */
 const CONFIG = {
   nama: "Kopi Sudut",
@@ -31,12 +34,23 @@ const CONFIG = {
     ["Area nyaman","Indoor ber-AC dan area semi-outdoor."],
     ["Harga ramah","Mulai Rp15 ribu per minuman."]
   ],
-  promo: { judul:"Promo bulan ini", teks:"Beli 2 kopi susu, gratis 1 roti bakar. Berlaku Senin sampai Kamis." },
+  promoJudul: "Promo dan event",
+  promoSub: "Lagi ada yang spesial. Sebut promonya ke kasir atau tanya lewat WhatsApp.",
+  promo: [ // satu baris = satu kartu promo.
+    // event = nama momen, periode = kapan berlaku (boleh ""), tombol = tulisan tombol (boleh dihapus)
+    // ilustrasi: "natal", "kopi", "tahunbaru", "hati"   |   warna: "merah", "coklat", "biru", "ungu", "hijau"
+    { event:"Natal & Akhir Tahun", judul:"Paket Natal Hangat", periode:"20 Des 2026 – 3 Jan 2027", teks:"2 minuman + 1 camilan hanya Rp55 ribu. Pas untuk kumpul bareng keluarga dan teman.", tombol:"Pesan paket Natal", ilustrasi:"natal", warna:"merah" },
+    { event:"Promo mingguan", judul:"Kopi Susu Dapat Bonus", periode:"Setiap Senin – Kamis", teks:"Beli 2 kopi susu, gratis 1 roti bakar.", tombol:"Tanya promo", ilustrasi:"kopi", warna:"coklat" }
+  ],
   galeri: ["img/foto-03.jpg","img/foto-04.jpg","img/foto-05.jpg","img/foto-06.jpg","img/foto-07.jpg","img/foto-08.jpg"],            // nama file foto, mis. "g1.jpg"
-  testimoni: [
+  testimoni: [ // isi teks, lalu nama. Berjalan otomatis seperti pita bergerak.
     ["Tempatnya tenang, kopinya pas. Sudah langganan kerja di sini.","Rina, freelancer"],
     ["Menu gampang dilihat dan pesan lewat WA cepat.","Dimas, mahasiswa"],
-    ["Cocok buat meeting kecil. Stafnya ramah.","Sari, pemilik usaha"]
+    ["Cocok buat meeting kecil. Stafnya ramah.","Sari, pemilik usaha"],
+    ["WiFi-nya stabil, colokan ada di mana-mana. Betah sampai malam.","Bagas, programmer"],
+    ["Kopi susunya enak, tidak terlalu manis. Roti bakarnya juara.","Putri, karyawan"],
+    ["Suasananya hangat, pas buat ngobrol santai bareng teman lama.","Andre, fotografer"],
+    ["Pesan lewat WhatsApp, sampai di sana tinggal ambil. Praktis sekali.","Melati, ibu rumah tangga"]
   ],
   menu: [ // kategori, nama, deskripsi, harga (angka), foto, [opsional] 1 = stiker Best seller
     ["Kopi","Kopi Susu Sudut","Espresso, susu segar, gula aren.",22000,"img/foto-09.jpg",1],
@@ -58,7 +72,7 @@ const CONFIG = {
     ["Pembayaran apa saja yang diterima?","Tunai, QRIS, dan transfer bank."],
     ["Bisa pesan antar?","Bisa lewat WhatsApp untuk area sekitar kafe."]
   ],
-  deskripsiFooter: "Kopi dari petani Sumatera, makanan buatan harian, dan tempat yang enak untuk duduk lama.",
+  deskripsiFooter: "Kopi Sumatera, makanan harian, dan sudut yang nyaman.",   // singkat saja
   pembayaran: "Tunai, QRIS, dan transfer bank",
   pesanPembuka: "Halo, saya mau pesan:"
 };
