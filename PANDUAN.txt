@@ -1,0 +1,14 @@
+PANDUAN TEMPLATE WEBSITE KAFE
+
+1. Ekstrak file ZIP, lalu buka index.html di browser (perlu internet).
+2. Ubah isi website HANYA di config.js (buka dengan Notepad atau VS Code).
+   Ganti teks di dalam tanda kutip. Jangan hapus koma atau kurung.
+3. Nomor WhatsApp: awali 62, tanpa +, spasi, atau 0 di depan.
+4. Foto: taruh foto di folder img, lalu tulis namanya di config.js,
+   misalnya "img/hero.jpg". Usahakan di bawah 300 KB per foto.
+5. Peta: Google Maps > cari kafe > Bagikan > Sematkan peta.
+   Salin hanya isi src="..." ke mapsEmbed.
+6. Online: unggah seluruh folder ke Netlify atau Cloudflare Pages.
+7. Setelah online, coba kirim pesanan dari HP ke nomor kafe.
+
+Testimoni, alamat, dan promo bawaan hanya contoh. Ganti dengan data asli.
